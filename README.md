@@ -17,5 +17,7 @@ Part of my path from infrastructure support to **data engineering**. See also my
 | [7](Day7.ipynb) | Hangman (putting it together) | Hangman |
 | [8](Day8.ipynb) | Functions with inputs, modulo | Caesar Cipher |
 | [9](Day9.ipynb) | Dictionaries, nesting | Secret Auction |
+| [10](Day10.ipynb) | Functions with outputs, docstrings | Calculator |
+| [11](Day11.ipynb) | Blackjack capstone (lists, functions, while loops) | Blackjack |
 
 > Notebook outputs are stripped on commit (see `.gitattributes`), so only the code is versioned.
