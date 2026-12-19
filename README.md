@@ -19,5 +19,6 @@ Part of my path from infrastructure support to **data engineering**. See also my
 | [9](Day9.ipynb) | Dictionaries, nesting | Secret Auction |
 | [10](Day10.ipynb) | Functions with outputs, docstrings | Calculator |
 | [11](Day11.ipynb) | Blackjack capstone (lists, functions, while loops) | Blackjack |
+| [12](Day12.ipynb) | Scope, global constants, namespaces | Number Guessing Game |
 
 > Notebook outputs are stripped on commit (see `.gitattributes`), so only the code is versioned.
